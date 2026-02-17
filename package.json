@@ -1,0 +1,12 @@
+{
+  "name": "test-server-app",
+  "version": "1.0.0",
+  "description": "Frontend + Backend Test Server App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
